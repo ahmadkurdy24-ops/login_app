@@ -1,0 +1,104 @@
+.<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+body {
+
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0%;
+}
+    .login-container
+
+ 
+.login-container
+{
+background-color #ffffff
+padding: 30px;
+border-radius: 10px;
+box-shadow: 0 4px 12px rgba(0,0,0,0,1);
+width: 320px;
+}
+h2
+
+text-align:center;
+color: #333333;
+margin-bottom: 20px;
+label
+
+{
+pmargin-bottom: 5px;
+color:#555555;
+font-size:14px;
+}
+
+input
+{
+width: 100%;
+padding: 10px;
+border: 1px solid#cccccc;
+border-radius: 5px;
+box-sizing: border-box;
+font-size: 14px;
+}
+
+button
+{
+width: 100%;
+padding: 10px;
+background-color: #4caf50;
+color: wheat;
+border: none;
+border-radius: 5px;
+font-size: 16px;
+cursor: pointer;
+}
+
+
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <h2>چوونەژوورەوە</h2>
+        <form>
+
+
+            <div>
+
+                <label for="username">ناوی بەکارهێنەر</label>
+                <input type="text"id="username"placeholder="ناوی بەکارهێەر بنووسە">
+            </div>
+            <div>
+
+<label for="password">تێپەڕەوشە</label>
+<input type="password"id="password"placeholder="تێپەڕەووشە بنووسە">
+
+            </div>
+            <button type="="submit">چوونەژوورەوە</button>
+        </form>
+    </div>
+    
+</body>
+<script>
+ function checklogin(event){
+    event.preventDefault():
+    const user=document.getElementById('username').value;
+    const pass=document.getElementById('password').value;
+    if(user==="admin" && pass==="12345"){
+
+        alert("بەخێربێیت")؛
+    }
+ else {
+
+
+alert("ناوی بەکارهێنەر یان تێپەڕەووشە هەڵەیە")؛
+ }}
+</script>
+</html>
